@@ -1,0 +1,6 @@
+{
+    "output.smartScroll.enabled": false,
+    "notebook.output.scrolling": true,
+    "notebook.output.wordWrap": true,
+    "editor.wordWrap": "on"
+}
